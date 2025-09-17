@@ -1,0 +1,15 @@
+This tool will, scan a particular directory, find any m4a, mp3 files and convert them
+into aac files, concurrently. 
+
+While converting, it can also put converted files back in a desired sorted fashion,
+creating directories based on composer, artist, etc (which ever is selected)
+
+
+
+
+
+
+Future Scopes : 
+1. Find any Audio or Video file in a directory, and convert it into supported formats
+2. Parametrize concurrency number, how many files concurrently needs to be converted.
+3. Patternize naming scheme so that tracks can be renamed.
